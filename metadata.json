@@ -1,0 +1,6 @@
+{
+  "name": "Sistema de Supermercado",
+  "description": "Sistema completo de controle de estoque, ponto de venda (vendas) e dashboard de relatórios para supermercados com integração Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
